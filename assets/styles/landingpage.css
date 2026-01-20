@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Chokokutai&family=Outfit:wght@100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Palette+Mosaic&family=Rock+3D&display=swap');
+
+.landingpage {
+    height: 92vh;
+    width: 100%;
+    background-image: url('../banner_img.png');
+    background-size: cover;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    /* background-image: url('../carosel3.jpg'); */
+
+    /* margin-top: 20px; */
+    .land {
+        /* position: relative; */
+        z-index: 2;
+        max-width: 500px;
+        margin-left: 80px;
+        color: white;
+
+        h1 {
+            font-family: "Chokokutai";
+            font-size: 45px;
+            color: #000;
+            /* width: 100%; */
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 20px;
+            font-family: "PT Sans", system-ui;
+            margin-bottom: 30px;
+            line-height: 1.5;
+            color: #2bcccc;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            transition: transform 1s;
+
+            a {
+                button {
+                    padding: 14px 28px;
+                    background: #000;
+                    color: #fff;
+                    border: none;
+                    cursor: pointer;
+                    font-size: 18px;
+                    font-weight: bold;
+                    transform: scale(1);
+
+                }
+
+                button:hover {
+                    color: #000;
+                    background: #fff;
+                    border-radius: 10px;
+                    border: 2px solid #000;
+                }
+            }
+
+            .outline {
+                padding: 14px 28px;
+                background: #fff;
+                color: #000;
+                border: 2px solid #fff;
+                cursor: pointer;
+                font-size: 18px;
+                font-weight: bold;
+            }
+
+            .outline:hover {
+                color: #fff;
+                background: #000;
+                border-radius: 10px;
+            }
+        }
+    }
+}
+
+.landingpage::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.1);
+}

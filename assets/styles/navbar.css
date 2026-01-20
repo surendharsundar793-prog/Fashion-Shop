@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Chokokutai&family=Outfit:wght@100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Palette+Mosaic&family=Rock+3D&display=swap');
+.navbar {
+    background: #2b3531;
+    height: 8vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   h2{
+    font-family:  "Chokokutai", system-ui;
+    color: #C8A45D;
+    letter-spacing: .3vw;
+    /* background: black; */
+    padding: 10px 10px;
+   }
+
+    ul {
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        height: 100%;
+        list-style: none;
+        gap:15vh;
+        margin-right:8vh;
+
+
+        li {
+            a{
+                font-weight: bold;
+                text-decoration: none;
+                color: #f2e9e9;
+                font-size: 20px;
+                
+            }
+            a:hover{
+                text-decoration: underline;
+                /* color: red; */
+            }
+        }
+        
+    }
+}

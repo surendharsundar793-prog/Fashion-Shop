@@ -1,0 +1,42 @@
+.showitem {
+    table {
+        margin: 2vh auto;
+        height: 50%;
+        width: 90%;
+        padding: 10px 10px;
+        border-collapse: collapse;
+        background-color: darkslategray;
+        color: aliceblue;
+
+        thead {
+            th {
+                padding: 10px 10px;
+            }
+        }
+
+        tbody {
+            td {
+                text-align: center;
+                font-family: sans-serif;
+                font-weight: bold;
+                padding: 10px 10px;
+
+                img {
+                    height: 100px;
+                    width: 100px;
+                    /* padding: 10px 10px; */
+                }
+                button{
+                    padding: 7px 13px;
+                    border: none;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    background: red;
+                }
+                button:hover{
+                    background: rgba(255, 0, 0, 0.616);
+                }
+            }
+        }
+    }
+}

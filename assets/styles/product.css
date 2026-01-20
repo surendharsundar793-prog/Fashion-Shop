@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Chokokutai&family=Outfit:wght@100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Palette+Mosaic&family=Rock+3D&display=swap');
+.product {
+    .category {
+        .category-box {
+            margin-bottom: 20px;
+            font-family: sans-serif;
+
+            ul {
+                flex-wrap: wrap;
+                margin: 1vh 0;
+                justify-content: space-evenly;
+                list-style: none;
+                display: flex;
+
+                li {
+                    border: none;
+                    background: #2a2c55;
+                    border-radius: 10px;
+                    color: white;
+                    padding: 1vh 1vw;
+                    font-weight: bold;
+                    cursor: pointer;
+                }
+
+                li:hover {
+                    box-shadow: 1px 1px 10px 1px rgba(0, 0, 0, 0.8);
+                }
+            }
+        }
+
+        .result {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            /* flex-wrap: wrap; */
+            justify-content: space-evenly;
+            row-gap: 20px;
+
+            .card {
+                border: none;
+                background: #f4f6f8;
+                box-shadow: 1px 1px 10px black;
+                height: 52vh;
+                width: 20vw;
+                margin-bottom: 10px;
+                padding: 10px 10px;
+                border-radius: 10px;
+                /* .category{
+                    text-align: center;
+                    font-weight: bold;
+                } */
+
+                img {
+                    display: block;
+                    margin: 1vh auto;
+                    height: 15vh;
+                    width: 8vw;
+                    margin-bottom: 20px;
+                    /* border: none; */
+                    /* background: #b2b3b1; */
+                    /* padding: 10px 10px; */
+                }
+
+                .title {
+                    text-align: center;
+                    font-size: 17px;
+                    font-weight: bold;
+                    width: 15vw;
+                    margin: auto;
+                    margin-bottom: 20px;
+                }
+
+                .item {
+                    display: flex;
+                    justify-content: space-around;
+                    font-size: 20px;
+                    margin-bottom: 10px;
+                    color: green;
+
+                    .rate {
+                        /* background: green; */
+                        color: green;
+                        /* padding: 8px 8px; */
+                        text-align: center;
+                    }
+                    .price{
+                        font-weight: bold;
+                    }
+                }
+
+                .description {
+                    height: 10vh;
+                    padding: 10px;
+                    width: 17vw;
+                    /* font-weight: bold; */
+                    border: none;
+                    text-align: justify;
+                    overflow-y: scroll;
+                    margin: auto;
+                    margin-bottom: 20px;
+                }
+
+                .btn {
+                    display: flex;
+                    justify-content: space-evenly;
+
+
+                    button {
+                        border: none;
+                        font-size: 17px;
+                        font-weight: bold;
+                        background: #ffcc;
+                        padding: 10px 10px;
+                        cursor: pointer;
+                        transition: transform ;
+                        border-radius: 10px;
+                    }
+                    button:hover{
+                        background: #4a2bff;
+                        transform: scale(.9);
+                        color: white;
+                    }
+                }
+            }
+        }
+        .back{
+            /* background: #2a2c55; */
+            background: url('../back.png') no-repeat center/cover;
+            height: 85vh;
+            width: 100%;
+            /* margin-bottom: 20px; */
+            /* margin-top: 10vh; */
+            h1{
+                text-align: center;
+                font-family: "Chokokutai";
+                /* margin-top: 10vh; */
+                
+            }
+            p{
+                text-align: center;
+                font-size: 35px;
+                font-family: "Chokokutai";
+                margin-top: 2vh;
+                font-weight: bold;
+            }
+        }
+    }
+}
